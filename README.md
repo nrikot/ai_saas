@@ -1,4 +1,5 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+This project is a business idea generator using OpenAI GPT5 mini model, it was [Next.js](https://nextjs.org) bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app). 
+React frontend with FastAPI Python on backend hosted on Vercel.
 
 ## Getting Started
 
@@ -14,7 +15,7 @@ pnpm dev
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+For Development Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
 You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
 
